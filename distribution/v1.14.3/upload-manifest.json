@@ -1,0 +1,97 @@
+{
+  "version": "1.14.3",
+  "staging_title": "Touch Bar 小龙猫 1.14.3 · 上传暂存",
+  "filename": "TouchBarChinchilla-1.14.3-universal.dmg",
+  "size": 120830548,
+  "sha256": "19a092ebd0931642c9ab5c41c4e677c4d9f833bf9031c936734f268569c8f1cc",
+  "base": {
+    "tag": "v1.13.4",
+    "filename": "TouchBarChinchilla-1.13.4-universal.dmg",
+    "size": 121873309,
+    "sha256": "a41ed0aea7abc1010c95441d4e65d6938f2533733e1878d1025964fbe47a834b"
+  },
+  "patch": {
+    "size": 9113660,
+    "sha256": "5b2790c5720c794f5e7807f60194e7ab735216686dd58886c6f583138822a694",
+    "parts": [
+      {
+        "name": "update-1.14.3.part00",
+        "size": 750000,
+        "sha256": "391399b8b9bebd118b32373b4e02812ad042ad6415dd95ed8bf862020cfb2363",
+        "git_sha": "c083dc8fb6f24e1c23df180ac316d39aabd02e5a"
+      },
+      {
+        "name": "update-1.14.3.part01",
+        "size": 750000,
+        "sha256": "fba3fc257063b409354f2da95fdf59eeda30ccd3fbc5839bb86674a940acd0a1",
+        "git_sha": "dc0dfc4313dde41b0d3c54a456da4548713de23d"
+      },
+      {
+        "name": "update-1.14.3.part02",
+        "size": 750000,
+        "sha256": "3ee123771c0fcf4719d3d65f0e86605383e39378f8aa2f99e5087d5781b591e4",
+        "git_sha": "aa6b6fcc5aa5de7cc9d06b9ef1c3aaeb1a7c750b"
+      },
+      {
+        "name": "update-1.14.3.part03",
+        "size": 750000,
+        "sha256": "5f0e20098177177b139984ba8fae451586f7c0f004ae6c9006fd53933e16ea55",
+        "git_sha": "99ba0664ee584544dd979e789ee92ca4ee65ab69"
+      },
+      {
+        "name": "update-1.14.3.part04",
+        "size": 750000,
+        "sha256": "a52897b5b48caebce30acd335a1244660de1cd49b20f01dbe69c3c04b28831fd",
+        "git_sha": "c5997b488679de2bf28ffae6806b40e20a81124e"
+      },
+      {
+        "name": "update-1.14.3.part05",
+        "size": 750000,
+        "sha256": "2b90d59f013b12b325273e04f83cb3fcbc470e98fcf7bb1494066a7171e7c8aa",
+        "git_sha": "eb7bb6d285ff3402489d1425edd4b784ee4358f2"
+      },
+      {
+        "name": "update-1.14.3.part06",
+        "size": 750000,
+        "sha256": "576033e96b7240d7796d8f7678a73163cc7b478061c9d8ba0ead4f0a4fc5bffe",
+        "git_sha": "8e0daed72956b888128d88db523f81f78119c8cb"
+      },
+      {
+        "name": "update-1.14.3.part07",
+        "size": 750000,
+        "sha256": "e2fa5f9c173b40113205be600ac40ad93350e99247c3338dbef7e5f37a29d269",
+        "git_sha": "26ffdcedc5fbb76af7c3205ae3fed0b168d13ac6"
+      },
+      {
+        "name": "update-1.14.3.part08",
+        "size": 750000,
+        "sha256": "4f4be4ac23fb3270ab5eb74211b8ec312c830783b9c8658ff430dcd3dc9de3e8",
+        "git_sha": "d8baebf25369f1445adfa3ede7eb5a83bf88dc5c"
+      },
+      {
+        "name": "update-1.14.3.part09",
+        "size": 750000,
+        "sha256": "eb3e1c2e16bf4f43abefed6dceafb41ca226745f500ba0174d53b8ca41ba8c61",
+        "git_sha": "63580ecd8f6036bfa1220c37c207b47ddeb9783f"
+      },
+      {
+        "name": "update-1.14.3.part10",
+        "size": 750000,
+        "sha256": "2d86bacbe4e9bae229ce0d869dd38c4997c3bcfab0cb76f13c142988a88e308e",
+        "git_sha": "1bae8a1a94ec33924e76c3f6d53945002fef916c"
+      },
+      {
+        "name": "update-1.14.3.part11",
+        "size": 750000,
+        "sha256": "69e5694be1103656ebede2232a8c6a2f823062ad0fc11cf8ac42fc3390100ab2",
+        "git_sha": "a86ac321264f7b3a6ac0f60f9a620cd1f18fccbc"
+      },
+      {
+        "name": "update-1.14.3.part12",
+        "size": 113660,
+        "sha256": "08cd1275fafe18b6aecaeebc46a7574088a9f9617a6ae9753a07d55cd730a719",
+        "git_sha": "13b3a4be5c2d8fc286078f6227256b7f0084bb75"
+      }
+    ]
+  }
+}
